@@ -57,7 +57,7 @@ One annual ZHVI value is missing for Columbia County in 2015. This observation i
 
 - [`01_data_preparation.ipynb`](code/01_data_preparation.ipynb) - Data cleaning, integration, and preparation
 - [`02_exploratory_data_analysis.ipynb`](code/02_exploratory_data_analysis.ipynb) - Housing value exploratory analysis
-- [`03_statistical_analysis.ipynb`](code/03_statistical_analysis.ipynb) - Housing value statistical analysis
+- [`03_consolidated_statistical_analysis.ipynb`](code/03_consolidated_statistical_analysis.ipynb) - Housing value statistical analysis
 
 ## Acknowledgements
 Python libraries used include pathlib, pandas, matplotlib.pyplot, numpy, seaborn, sklearn, statsmodels and scipy
