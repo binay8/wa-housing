@@ -59,32 +59,6 @@ One annual ZHVI value is missing for Columbia County in 2015. This observation i
 - [`02_exploratory_data_analysis.ipynb`](code/02_exploratory_data_analysis.ipynb) - Housing value exploratory analysis
 - [`03_consolidated_statistical_analysis.ipynb`](code/03_consolidated_statistical_analysis.ipynb) - Housing value statistical analysis
 
-## Getting Started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/binay8/wa-housing.git
-cd wa-housing
-```
-
-Install the required Python packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-Launch Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-Run the notebooks in the following order:
-
-1. `code/01_data_preparation.ipynb`
-2. `code/02_exploratory_data_analysis.ipynb`
-3. `code/03_consolidated_statistical_analysis.ipynb`
 
 ## Acknowledgements
 Python libraries used include pathlib, pandas, matplotlib.pyplot, numpy, seaborn, sklearn, statsmodels and scipy
