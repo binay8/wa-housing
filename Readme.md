@@ -48,7 +48,7 @@ One annual ZHVI value is missing for Columbia County in 2015. This observation i
 
 ## Repository Structure
 
-- `code/`: Jupyter notebooks for data preparation, exploratory analysis
+- `code/`: Jupyter notebooks for data preparation, exploratory analysis, and statistical modeling.
 - `data/`: Original, cleaned, and merged datasets
 - `reports/`: Project documentation and reports
 - `requirements.txt`: Python dependencies
