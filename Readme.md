@@ -16,7 +16,7 @@ Our goal is to identify statistical relationships between economic indicators an
 
 1. Median Household Income: Is median household income significantly associated with home values in Washington State?
 2. Unemployment Rate: Is the unemployment rate significantly associated with home values in Washington State?
-3. Multiple Regression: Which economic predictors: median household income, unemployment rate, and mortgage interest rate have statistically significant associations with home values after adjusting for the other predictors?
+3. Multiple Regression: Which economic predictors-median household income, unemployment rate, and mortgage interest rate-have statistically significant associations with home values after adjusting for the other predictors?
 4. Regional Classification: Does including WSDOT regional classification improve the explanatory performance of a regression model beyond median household income, unemployment rates, and mortgage interest rates?
 
 ## Data
@@ -48,7 +48,7 @@ One annual ZHVI value is missing for Columbia County in 2015. This observation i
 
 ## Repository Structure
 
-- `code/`: Jupyter notebooks for data preparation and exploratory analysis
+- `code/`: Jupyter notebooks for data preparation, exploratory analysis
 - `data/`: Original, cleaned, and merged datasets
 - `reports/`: Project documentation and reports
 - `requirements.txt`: Python dependencies
@@ -58,6 +58,33 @@ One annual ZHVI value is missing for Columbia County in 2015. This observation i
 - [`01_data_preparation.ipynb`](code/01_data_preparation.ipynb) - Data cleaning, integration, and preparation
 - [`02_exploratory_data_analysis.ipynb`](code/02_exploratory_data_analysis.ipynb) - Housing value exploratory analysis
 - [`03_consolidated_statistical_analysis.ipynb`](code/03_consolidated_statistical_analysis.ipynb) - Housing value statistical analysis
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/binay8/wa-housing.git
+cd wa-housing
+```
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Run the notebooks in the following order:
+
+1. `code/01_data_preparation.ipynb`
+2. `code/02_exploratory_data_analysis.ipynb`
+3. `code/03_consolidated_statistical_analysis.ipynb`
 
 ## Acknowledgements
 Python libraries used include pathlib, pandas, matplotlib.pyplot, numpy, seaborn, sklearn, statsmodels and scipy
